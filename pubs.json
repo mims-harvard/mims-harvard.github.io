@@ -491,8 +491,8 @@
 
      {
       "key": "submission26f",
-      "author": ["Ying Jin*", "Intae Moon*", "Marinka Zitnik"],
-      "title": "Act or Defer: Error-Controlled Decision Policies for Medical Foundation Models",
+      "author": ["Intae Moon*", "Ying Jin*", "Mustafa Saleh", "Alexander Gusev", "Marinka Zitnik"],
+      "title": "Error-Controlled Decision Policies for Medical Foundation Models",
       "venue": "In Review",
       "year": "2026",
       "thumbnail": "StratCP26.png",
@@ -502,7 +502,8 @@
       "supp":
       {
         "project website": "https://zitniklab.hms.harvard.edu/projects/StratCP",
-        "code": "https://github.com/mims-harvard/StratCP"
+        "code": "https://github.com/mims-harvard/StratCP",
+        "medRxiv": "https://www.medrxiv.org/content/10.64898/2026.02.23.26346927"
       }
     },
 
